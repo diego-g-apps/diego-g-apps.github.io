@@ -104,9 +104,10 @@
     "slug": "inca-chess",
     "nombre": "Inca Chess",
     "paquete": "com.ahlanenergy.incachess",
-    "version": "0.2.0",
-    "tipo": "sin_red",
+    "version": "0.2.3",
+    "tipo": "admob",
     "en_desarrollo": false,
+    "anuncios_g": true,
     "icono": false,
     "descripcion": {
       "es": "Ajedrez de incas contra españoles, contra la IA o entre dos jugadores.",
@@ -119,7 +120,20 @@
       "en": ["The game you save to continue later.", "Your preferences, such as the chosen board.", "A local profile with a randomly generated player name and your game history. It never leaves your phone."],
       "it": ["La partita che salvi per continuarla più tardi.", "Le tue preferenze, come la scacchiera scelta.", "Un profilo locale con un nome di giocatore generato a caso e la cronologia delle partite. Non esce dal tuo telefono."],
       "pt": ["A partida que você salva para continuar depois.", "Suas preferências, como o tabuleiro escolhido.", "Um perfil local com um nome de jogador gerado aleatoriamente e seu histórico de partidas. Ele não sai do seu telefone."]
-    }
+    },
+    "anuncio": {
+      "es": "un banner en la parte inferior del menú principal (nunca durante las partidas)",
+      "en": "a banner at the bottom of the main menu (never during games)",
+      "it": "un banner nella parte inferiore del menu principale (mai durante le partite)",
+      "pt": "um banner na parte inferior do menu principal (nunca durante as partidas)"
+    },
+    "boton_privacidad": {
+      "es": "el botón «Privacidad de anuncios» del menú principal",
+      "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
+      "it": "il pulsante «Privacidad de anuncios» del menu principale",
+      "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
+    },
+    "fecha_iso": "2026-11-29"
   },
   {
     "slug": "alpaca-racing",

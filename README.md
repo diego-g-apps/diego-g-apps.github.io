@@ -69,8 +69,7 @@ Cuando una versión nueva añade o quita anuncios, SDK de terceros, permisos, cu
 online o envío de datos a un servidor, o cambia el público objetivo. Después hay que revisar también el
 formulario **Seguridad de los datos** de esa app en Play Console.
 
-**Inca Chess:** la versión 0.2.0 tiene el modo online desactivado y no pide Internet. Si se activa el modo
-online, hay que reescribir su política antes de publicar esa versión.
+**Inca Chess:** desde la versión 0.2.3 (código 4) lleva AdMob: banner abajo solo en el menú principal, contenido de anuncios G, formulario UMP y botón «Privacidad de anuncios». El modo online sigue desactivado; si se activa, hay que ampliar la política antes de publicar esa versión.
 
 **Alpaca Racing:** desde la versión 0.2.0 (código 2) lleva AdMob: banner abajo solo en el menú principal, contenido de anuncios G, formulario UMP y botón «Privacidad de anuncios». Sin copia de seguridad de Android.
 
