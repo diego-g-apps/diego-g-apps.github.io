@@ -1,209 +1,326 @@
 [
-  {
-    "slug": "ruleta-de-limpieza",
-    "nombre": "Ruleta de Limpieza",
-    "paquete": "com.ahlanenergy.ruletadelimpieza",
-    "version": "2.0.0.7",
-    "tipo": "admob",
-    "en_desarrollo": false,
-    "icono": true,
-    "descripcion": {
-      "es": "Reparte las tareas de casa girando una ruleta.",
-      "en": "Share out the household chores by spinning a wheel.",
-      "it": "Distribuisci le faccende di casa girando una ruota.",
-      "pt": "Divida as tarefas de casa girando uma roleta."
-    },
-    "datos_locales": {
-      "es": ["La lista de tareas que escribes para la ruleta.", "Tus ajustes de sonido y música."],
-      "en": ["The list of chores you type in for the wheel.", "Your sound and music settings."],
-      "it": ["L'elenco delle faccende che scrivi per la ruota.", "Le tue impostazioni di suoni e musica."],
-      "pt": ["A lista de tarefas que você escreve para a roleta.", "Suas configurações de som e música."]
-    },
-    "anuncio": {
-      "es": "un banner en la parte superior de la pantalla",
-      "en": "a banner at the top of the screen",
-      "it": "un banner nella parte superiore dello schermo",
-      "pt": "um banner na parte superior da tela"
-    },
-    "boton_privacidad": {
-      "es": "el botón «Privacidad de anuncios» de la pantalla de configuración",
-      "en": "the “Privacidad de anuncios” (ad privacy) button on the settings screen",
-      "it": "il pulsante «Privacidad de anuncios» nella schermata delle impostazioni",
-      "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) na tela de configurações"
-    }
+ {
+  "slug": "ruleta-de-limpieza",
+  "nombre": "Ruleta de Limpieza",
+  "paquete": "com.ahlanenergy.ruletadelimpieza",
+  "version": "2.0.0.7",
+  "tipo": "admob",
+  "en_desarrollo": false,
+  "icono": true,
+  "descripcion": {
+   "es": "Reparte las tareas de casa girando una ruleta.",
+   "en": "Share out the household chores by spinning a wheel.",
+   "it": "Distribuisci le faccende di casa girando una ruota.",
+   "pt": "Divida as tarefas de casa girando uma roleta."
   },
-  {
-    "slug": "hockey-de-mesa-relax",
-    "nombre": "Hockey de Mesa Relax",
-    "paquete": "com.ahlanenergy.hockeydemesarelax",
-    "version": "1.0.0.9",
-    "tipo": "admob",
-    "en_desarrollo": false,
-    "icono": true,
-    "descripcion": {
-      "es": "Partidas de hockey de mesa contra la máquina.",
-      "en": "Air hockey matches against the computer.",
-      "it": "Partite di air hockey contro il computer.",
-      "pt": "Partidas de hóquei de mesa contra o computador."
-    },
-    "datos_locales": {
-      "es": ["Tus ajustes de música y efectos de sonido.", "Tu progreso en el juego (niveles desbloqueados)."],
-      "en": ["Your music and sound effect settings.", "Your progress in the game (unlocked levels)."],
-      "it": ["Le tue impostazioni di musica ed effetti sonori.", "I tuoi progressi nel gioco (livelli sbloccati)."],
-      "pt": ["Suas configurações de música e efeitos sonoros.", "Seu progresso no jogo (níveis desbloqueados)."]
-    },
-    "anuncio": {
-      "es": "un banner en la parte inferior del menú principal",
-      "en": "a banner at the bottom of the main menu",
-      "it": "un banner nella parte inferiore del menu principale",
-      "pt": "um banner na parte inferior do menu principal"
-    },
-    "boton_privacidad": {
-      "es": "el botón «Privacidad» del menú principal",
-      "en": "the “Privacidad” (privacy) button in the main menu",
-      "it": "il pulsante «Privacidad» del menu principale",
-      "pt": "o botão “Privacidad” (privacidade) no menu principal"
-    }
+  "datos_locales": {
+   "es": [
+    "La lista de tareas que escribes para la ruleta.",
+    "Tus ajustes de sonido y música."
+   ],
+   "en": [
+    "The list of chores you type in for the wheel.",
+    "Your sound and music settings."
+   ],
+   "it": [
+    "L'elenco delle faccende che scrivi per la ruota.",
+    "Le tue impostazioni di suoni e musica."
+   ],
+   "pt": [
+    "A lista de tarefas que você escreve para a roleta.",
+    "Suas configurações de som e música."
+   ]
   },
-  {
-    "slug": "crucigrama-de-jergas",
-    "nombre": "Crucigrama de Jergas",
-    "paquete": "com.ahlanenergy.crucigramadejergas",
-    "version": "2.0.0",
-    "tipo": "admob",
-    "en_desarrollo": false,
-    "icono": true,
-    "anuncios_g": true,
-    "enlaces_externos": true,
-    "descripcion": {
-      "es": "Crucigramas con las jergas y expresiones de Latinoamérica.",
-      "en": "Crosswords built from Latin American slang and expressions.",
-      "it": "Cruciverba con lo slang e le espressioni dell'America Latina.",
-      "pt": "Palavras cruzadas com gírias e expressões da América Latina."
-    },
-    "datos_locales": {
-      "es": ["Tu progreso: niveles ganados, partidas en curso, tiempos récord y expresiones de tu colección.", "Tus ajustes del juego."],
-      "en": ["Your progress: levels won, games in progress, best times and the expressions in your collection.", "Your game settings."],
-      "it": ["I tuoi progressi: livelli vinti, partite in corso, tempi record ed espressioni della tua collezione.", "Le tue impostazioni di gioco."],
-      "pt": ["Seu progresso: níveis vencidos, partidas em andamento, melhores tempos e expressões da sua coleção.", "Suas configurações do jogo."]
-    },
-    "anuncio": {
-      "es": "un banner en la parte inferior del menú principal y, a veces, un anuncio a pantalla completa (intersticial) cuando eliges cómo continuar después de perder una partida por tiempo",
-      "en": "a banner at the bottom of the main menu and, sometimes, a full-screen (interstitial) ad when you choose how to continue after losing a game on time",
-      "it": "un banner nella parte inferiore del menu principale e, a volte, un annuncio a schermo intero (interstitial) quando scegli come continuare dopo aver perso una partita per tempo scaduto",
-      "pt": "um banner na parte inferior do menu principal e, às vezes, um anúncio em tela cheia (intersticial) quando você escolhe como continuar depois de perder uma partida por tempo"
-    },
-    "boton_privacidad": {
-      "es": "el botón «Privacidad de anuncios» de la pantalla de Ajustes",
-      "en": "the “Privacidad de anuncios” (ad privacy) button on the Ajustes (settings) screen",
-      "it": "il pulsante «Privacidad de anuncios» nella schermata Ajustes (impostazioni)",
-      "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) na tela Ajustes (configurações)"
-    }
+  "anuncio": {
+   "es": "un banner en la parte superior de la pantalla",
+   "en": "a banner at the top of the screen",
+   "it": "un banner nella parte superiore dello schermo",
+   "pt": "um banner na parte superior da tela"
   },
-  {
-    "slug": "inca-chess",
-    "nombre": "Inca Chess",
-    "paquete": "com.ahlanenergy.incachess",
-    "version": "0.2.3",
-    "tipo": "admob",
-    "en_desarrollo": false,
-    "anuncios_g": true,
-    "icono": false,
-    "descripcion": {
-      "es": "Ajedrez de incas contra españoles, contra la IA o entre dos jugadores.",
-      "en": "Chess with Incas against Spaniards, versus the AI or two players.",
-      "it": "Scacchi tra inca e spagnoli, contro l'IA o tra due giocatori.",
-      "pt": "Xadrez de incas contra espanhóis, contra a IA ou entre dois jogadores."
-    },
-    "datos_locales": {
-      "es": ["La partida que guardas para continuarla más tarde.", "Tus preferencias, como el tablero elegido.", "Un perfil local con un nombre de jugador generado al azar y tu historial de partidas. No sale de tu teléfono."],
-      "en": ["The game you save to continue later.", "Your preferences, such as the chosen board.", "A local profile with a randomly generated player name and your game history. It never leaves your phone."],
-      "it": ["La partita che salvi per continuarla più tardi.", "Le tue preferenze, come la scacchiera scelta.", "Un profilo locale con un nome di giocatore generato a caso e la cronologia delle partite. Non esce dal tuo telefono."],
-      "pt": ["A partida que você salva para continuar depois.", "Suas preferências, como o tabuleiro escolhido.", "Um perfil local com um nome de jogador gerado aleatoriamente e seu histórico de partidas. Ele não sai do seu telefone."]
-    },
-    "anuncio": {
-      "es": "un banner en la parte inferior del menú principal (nunca durante las partidas)",
-      "en": "a banner at the bottom of the main menu (never during games)",
-      "it": "un banner nella parte inferiore del menu principale (mai durante le partite)",
-      "pt": "um banner na parte inferior do menu principal (nunca durante as partidas)"
-    },
-    "boton_privacidad": {
-      "es": "el botón «Privacidad de anuncios» del menú principal",
-      "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
-      "it": "il pulsante «Privacidad de anuncios» del menu principale",
-      "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
-    },
-    "fecha_iso": "2026-11-29"
-  },
-  {
-    "slug": "alpaca-racing",
-    "nombre": "Alpaca Racing",
-    "paquete": "com.ahlanenergy.alpacaracing",
-    "version": "0.2.0",
-    "tipo": "admob",
-    "en_desarrollo": false,
-    "anuncios_g": true,
-    "icono": true,
-    "descripcion": {
-      "es": "Carreras de alpacas en los Andes: elige tu favorita y mira la carrera.",
-      "en": "Alpaca races in the Andes: pick your favourite and watch the race.",
-      "it": "Corse di alpaca sulle Ande: scegli la tua preferita e guarda la gara.",
-      "pt": "Corridas de alpacas nos Andes: escolha a sua favorita e assista à corrida."
-    },
-    "datos_locales": {
-      "es": ["Tus ajustes de sonido y música."],
-      "en": ["Your sound and music settings."],
-      "it": ["Le tue impostazioni di suoni e musica."],
-      "pt": ["Suas configurações de som e música."]
-    },
-    "anuncio": {
-      "es": "un banner en la parte inferior del menú principal (nunca durante las carreras)",
-      "en": "a banner at the bottom of the main menu (never during races)",
-      "it": "un banner nella parte inferiore del menu principale (mai durante le gare)",
-      "pt": "um banner na parte inferior do menu principal (nunca durante as corridas)"
-    },
-    "boton_privacidad": {
-      "es": "el botón «Privacidad de anuncios» del menú principal",
-      "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
-      "it": "il pulsante «Privacidad de anuncios» del menu principale",
-      "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
-    },
-    "fecha_iso": "2026-11-26"
-  },
-  {
-    "slug": "mr-hero-greek-myths",
-    "nombre": "Mr. Hero: Greek Myths",
-    "paquete": "com.ahlanenergy.mrherogreek",
-    "version": "2.0.0",
-    "tipo": "admob",
-    "en_desarrollo": false,
-    "icono": true,
-    "anuncios_g": true,
-    "copia_android": true,
-    "descripcion": {
-      "es": "Puzles de arco y flechas con Ulises en la mitología griega.",
-      "en": "Bow-and-arrow puzzles with Odysseus in Greek mythology.",
-      "it": "Puzzle con arco e frecce insieme a Ulisse nella mitologia greca.",
-      "pt": "Quebra-cabeças de arco e flecha com Ulisses na mitologia grega."
-    },
-    "datos_locales": {
-      "es": ["Tu progreso: las estrellas conseguidas en cada nivel (que también desbloquean los niveles siguientes).", "Las estrellas gastadas en la tienda, los aspectos de Ulises que has comprado y el que llevas puesto.", "Tus ajustes de sonido y música."],
-      "en": ["Your progress: the stars earned in each level (which also unlock the next levels).", "The stars spent in the shop, the Odysseus skins you have bought and the one you are wearing.", "Your sound and music settings."],
-      "it": ["I tuoi progressi: le stelle ottenute in ogni livello (che sbloccano anche i livelli successivi).", "Le stelle spese nel negozio, gli aspetti di Ulisse che hai comprato e quello che indossi.", "Le tue impostazioni di suoni e musica."],
-      "pt": ["Seu progresso: as estrelas conquistadas em cada nível (que também desbloqueiam os níveis seguintes).", "As estrelas gastas na loja, as roupas de Ulisses que você comprou e a que está usando.", "Suas configurações de som e música."]
-    },
-    "anuncio": {
-      "es": "un banner en la parte inferior del menú principal y, cada dos derrotas, un anuncio a pantalla completa (intersticial) al pulsar «Reintentar»",
-      "en": "a banner at the bottom of the main menu and, after every second defeat, a full-screen (interstitial) ad when you tap “Reintentar” (retry)",
-      "it": "un banner nella parte inferiore del menu principale e, ogni due sconfitte, un annuncio a schermo intero (interstitial) quando tocchi «Reintentar» (riprova)",
-      "pt": "um banner na parte inferior do menu principal e, a cada duas derrotas, um anúncio em tela cheia (intersticial) quando você toca em “Reintentar” (tentar de novo)"
-    },
-    "boton_privacidad": {
-      "es": "el botón «Privacidad de anuncios» del menú principal",
-      "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
-      "it": "il pulsante «Privacidad de anuncios» del menu principale",
-      "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
-    },
-    "fecha_iso": "2026-11-25"
+  "boton_privacidad": {
+   "es": "el botón «Privacidad de anuncios» de la pantalla de configuración",
+   "en": "the “Privacidad de anuncios” (ad privacy) button on the settings screen",
+   "it": "il pulsante «Privacidad de anuncios» nella schermata delle impostazioni",
+   "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) na tela de configurações"
   }
+ },
+ {
+  "slug": "hockey-de-mesa-relax",
+  "nombre": "Hockey de Mesa Relax",
+  "paquete": "com.ahlanenergy.hockeydemesarelax",
+  "version": "1.0.0.9",
+  "tipo": "admob",
+  "en_desarrollo": false,
+  "icono": true,
+  "descripcion": {
+   "es": "Partidas de hockey de mesa contra la máquina.",
+   "en": "Air hockey matches against the computer.",
+   "it": "Partite di air hockey contro il computer.",
+   "pt": "Partidas de hóquei de mesa contra o computador."
+  },
+  "datos_locales": {
+   "es": [
+    "Tus ajustes de música y efectos de sonido.",
+    "Tu progreso en el juego (niveles desbloqueados)."
+   ],
+   "en": [
+    "Your music and sound effect settings.",
+    "Your progress in the game (unlocked levels)."
+   ],
+   "it": [
+    "Le tue impostazioni di musica ed effetti sonori.",
+    "I tuoi progressi nel gioco (livelli sbloccati)."
+   ],
+   "pt": [
+    "Suas configurações de música e efeitos sonoros.",
+    "Seu progresso no jogo (níveis desbloqueados)."
+   ]
+  },
+  "anuncio": {
+   "es": "un banner en la parte inferior del menú principal",
+   "en": "a banner at the bottom of the main menu",
+   "it": "un banner nella parte inferiore del menu principale",
+   "pt": "um banner na parte inferior do menu principal"
+  },
+  "boton_privacidad": {
+   "es": "el botón «Privacidad» del menú principal",
+   "en": "the “Privacidad” (privacy) button in the main menu",
+   "it": "il pulsante «Privacidad» del menu principale",
+   "pt": "o botão “Privacidad” (privacidade) no menu principal"
+  }
+ },
+ {
+  "slug": "crucigrama-de-jergas",
+  "nombre": "Crucigrama de Jergas",
+  "paquete": "com.ahlanenergy.crucigramadejergas",
+  "version": "2.0.0",
+  "tipo": "admob",
+  "en_desarrollo": false,
+  "icono": true,
+  "anuncios_g": true,
+  "enlaces_externos": true,
+  "descripcion": {
+   "es": "Crucigramas con las jergas y expresiones de Latinoamérica.",
+   "en": "Crosswords built from Latin American slang and expressions.",
+   "it": "Cruciverba con lo slang e le espressioni dell'America Latina.",
+   "pt": "Palavras cruzadas com gírias e expressões da América Latina."
+  },
+  "datos_locales": {
+   "es": [
+    "Tu progreso: niveles ganados, partidas en curso, tiempos récord y expresiones de tu colección.",
+    "Tus ajustes del juego."
+   ],
+   "en": [
+    "Your progress: levels won, games in progress, best times and the expressions in your collection.",
+    "Your game settings."
+   ],
+   "it": [
+    "I tuoi progressi: livelli vinti, partite in corso, tempi record ed espressioni della tua collezione.",
+    "Le tue impostazioni di gioco."
+   ],
+   "pt": [
+    "Seu progresso: níveis vencidos, partidas em andamento, melhores tempos e expressões da sua coleção.",
+    "Suas configurações do jogo."
+   ]
+  },
+  "anuncio": {
+   "es": "un banner en la parte inferior del menú principal y, a veces, un anuncio a pantalla completa (intersticial) cuando eliges cómo continuar después de perder una partida por tiempo",
+   "en": "a banner at the bottom of the main menu and, sometimes, a full-screen (interstitial) ad when you choose how to continue after losing a game on time",
+   "it": "un banner nella parte inferiore del menu principale e, a volte, un annuncio a schermo intero (interstitial) quando scegli come continuare dopo aver perso una partita per tempo scaduto",
+   "pt": "um banner na parte inferior do menu principal e, às vezes, um anúncio em tela cheia (intersticial) quando você escolhe como continuar depois de perder uma partida por tempo"
+  },
+  "boton_privacidad": {
+   "es": "el botón «Privacidad de anuncios» de la pantalla de Ajustes",
+   "en": "the “Privacidad de anuncios” (ad privacy) button on the Ajustes (settings) screen",
+   "it": "il pulsante «Privacidad de anuncios» nella schermata Ajustes (impostazioni)",
+   "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) na tela Ajustes (configurações)"
+  }
+ },
+ {
+  "slug": "inca-chess",
+  "nombre": "Inca Chess",
+  "paquete": "com.ahlanenergy.incachess",
+  "version": "0.2.3",
+  "tipo": "admob",
+  "en_desarrollo": false,
+  "anuncios_g": true,
+  "icono": false,
+  "descripcion": {
+   "es": "Ajedrez de incas contra españoles, contra la IA o entre dos jugadores.",
+   "en": "Chess with Incas against Spaniards, versus the AI or two players.",
+   "it": "Scacchi tra inca e spagnoli, contro l'IA o tra due giocatori.",
+   "pt": "Xadrez de incas contra espanhóis, contra a IA ou entre dois jogadores."
+  },
+  "datos_locales": {
+   "es": [
+    "La partida que guardas para continuarla más tarde.",
+    "Tus preferencias, como el tablero elegido.",
+    "Un perfil local con un nombre de jugador generado al azar y tu historial de partidas. No sale de tu teléfono."
+   ],
+   "en": [
+    "The game you save to continue later.",
+    "Your preferences, such as the chosen board.",
+    "A local profile with a randomly generated player name and your game history. It never leaves your phone."
+   ],
+   "it": [
+    "La partita che salvi per continuarla più tardi.",
+    "Le tue preferenze, come la scacchiera scelta.",
+    "Un profilo locale con un nome di giocatore generato a caso e la cronologia delle partite. Non esce dal tuo telefono."
+   ],
+   "pt": [
+    "A partida que você salva para continuar depois.",
+    "Suas preferências, como o tabuleiro escolhido.",
+    "Um perfil local com um nome de jogador gerado aleatoriamente e seu histórico de partidas. Ele não sai do seu telefone."
+   ]
+  },
+  "anuncio": {
+   "es": "un banner en la parte inferior del menú principal (nunca durante las partidas)",
+   "en": "a banner at the bottom of the main menu (never during games)",
+   "it": "un banner nella parte inferiore del menu principale (mai durante le partite)",
+   "pt": "um banner na parte inferior do menu principal (nunca durante as partidas)"
+  },
+  "boton_privacidad": {
+   "es": "el botón «Privacidad de anuncios» del menú principal",
+   "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
+   "it": "il pulsante «Privacidad de anuncios» del menu principale",
+   "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
+  },
+  "fecha_iso": "2026-11-29"
+ },
+ {
+  "slug": "alpaca-racing",
+  "nombre": "Alpaca Racing",
+  "paquete": "com.ahlanenergy.alpacaracing",
+  "version": "0.2.0",
+  "tipo": "admob",
+  "en_desarrollo": false,
+  "anuncios_g": true,
+  "icono": true,
+  "descripcion": {
+   "es": "Carreras de alpacas en los Andes: elige tu favorita y mira la carrera.",
+   "en": "Alpaca races in the Andes: pick your favourite and watch the race.",
+   "it": "Corse di alpaca sulle Ande: scegli la tua preferita e guarda la gara.",
+   "pt": "Corridas de alpacas nos Andes: escolha a sua favorita e assista à corrida."
+  },
+  "datos_locales": {
+   "es": [
+    "Tus ajustes de sonido y música."
+   ],
+   "en": [
+    "Your sound and music settings."
+   ],
+   "it": [
+    "Le tue impostazioni di suoni e musica."
+   ],
+   "pt": [
+    "Suas configurações de som e música."
+   ]
+  },
+  "anuncio": {
+   "es": "un banner en la parte inferior del menú principal (nunca durante las carreras)",
+   "en": "a banner at the bottom of the main menu (never during races)",
+   "it": "un banner nella parte inferiore del menu principale (mai durante le gare)",
+   "pt": "um banner na parte inferior do menu principal (nunca durante as corridas)"
+  },
+  "boton_privacidad": {
+   "es": "el botón «Privacidad de anuncios» del menú principal",
+   "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
+   "it": "il pulsante «Privacidad de anuncios» del menu principale",
+   "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
+  },
+  "fecha_iso": "2026-11-26"
+ },
+ {
+  "slug": "mr-hero-greek-myths",
+  "nombre": "Mr. Hero: Greek Myths",
+  "paquete": "com.ahlanenergy.mrherogreek",
+  "version": "2.0.0",
+  "tipo": "admob",
+  "en_desarrollo": false,
+  "icono": true,
+  "anuncios_g": true,
+  "copia_android": true,
+  "descripcion": {
+   "es": "Puzles de arco y flechas con Ulises en la mitología griega.",
+   "en": "Bow-and-arrow puzzles with Odysseus in Greek mythology.",
+   "it": "Puzzle con arco e frecce insieme a Ulisse nella mitologia greca.",
+   "pt": "Quebra-cabeças de arco e flecha com Ulisses na mitologia grega."
+  },
+  "datos_locales": {
+   "es": [
+    "Tu progreso: las estrellas conseguidas en cada nivel (que también desbloquean los niveles siguientes).",
+    "Las estrellas gastadas en la tienda, los aspectos de Ulises que has comprado y el que llevas puesto.",
+    "Tus ajustes de sonido y música."
+   ],
+   "en": [
+    "Your progress: the stars earned in each level (which also unlock the next levels).",
+    "The stars spent in the shop, the Odysseus skins you have bought and the one you are wearing.",
+    "Your sound and music settings."
+   ],
+   "it": [
+    "I tuoi progressi: le stelle ottenute in ogni livello (che sbloccano anche i livelli successivi).",
+    "Le stelle spese nel negozio, gli aspetti di Ulisse che hai comprato e quello che indossi.",
+    "Le tue impostazioni di suoni e musica."
+   ],
+   "pt": [
+    "Seu progresso: as estrelas conquistadas em cada nível (que também desbloqueiam os níveis seguintes).",
+    "As estrelas gastas na loja, as roupas de Ulisses que você comprou e a que está usando.",
+    "Suas configurações de som e música."
+   ]
+  },
+  "anuncio": {
+   "es": "un banner en la parte inferior del menú principal y, cada dos derrotas, un anuncio a pantalla completa (intersticial) al pulsar «Reintentar»",
+   "en": "a banner at the bottom of the main menu and, after every second defeat, a full-screen (interstitial) ad when you tap “Reintentar” (retry)",
+   "it": "un banner nella parte inferiore del menu principale e, ogni due sconfitte, un annuncio a schermo intero (interstitial) quando tocchi «Reintentar» (riprova)",
+   "pt": "um banner na parte inferior do menu principal e, a cada duas derrotas, um anúncio em tela cheia (intersticial) quando você toca em “Reintentar” (tentar de novo)"
+  },
+  "boton_privacidad": {
+   "es": "el botón «Privacidad de anuncios» del menú principal",
+   "en": "the “Privacidad de anuncios” (ad privacy) button in the main menu",
+   "it": "il pulsante «Privacidad de anuncios» del menu principale",
+   "pt": "o botão “Privacidad de anuncios” (privacidade dos anúncios) no menu principal"
+  },
+  "fecha_iso": "2026-11-25"
+ },
+ {
+  "slug": "master-of-zigzag",
+  "nombre": "Master of Zigzag",
+  "paquete": "com.ahlanenergy.masterofzigzag",
+  "version": "2.0.0",
+  "tipo": "sin_red",
+  "permisos": [
+   "VIBRATE"
+  ],
+  "en_desarrollo": false,
+  "icono": true,
+  "fecha_iso": "2026-12-03",
+  "descripcion": {
+   "es": "Arcade 3D infinito: guía a tu dragón por una pista en zigzag y lanza bolas de fuego.",
+   "en": "Endless 3D arcade: guide your dragon along a zigzag track and shoot fireballs.",
+   "it": "Arcade 3D infinito: guida il tuo drago lungo una pista a zigzag e lancia palle di fuoco.",
+   "pt": "Arcade 3D infinito: guie seu dragão por uma pista em zigue-zague e lance bolas de fogo."
+  },
+  "datos_locales": {
+   "es": [
+    "Tus ajustes: música, efectos de sonido, vibración y guías táctiles.",
+    "Tu progreso: récord, monedas, dragones desbloqueados y el dragón elegido.",
+    "Estadísticas de tus partidas (partidas jugadas, distancia, tiempo, enemigos y obstáculos destruidos)."
+   ],
+   "en": [
+    "Your settings: music, sound effects, vibration and touch guides.",
+    "Your progress: high score, coins, unlocked dragons and the selected dragon.",
+    "Statistics of your games (games played, distance, time, enemies and obstacles destroyed)."
+   ],
+   "it": [
+    "Le tue impostazioni: musica, effetti sonori, vibrazione e guide touch.",
+    "I tuoi progressi: record, monete, draghi sbloccati e il drago scelto.",
+    "Le statistiche delle tue partite (partite giocate, distanza, tempo, nemici e ostacoli distrutti)."
+   ],
+   "pt": [
+    "Suas configurações: música, efeitos sonoros, vibração e guias de toque.",
+    "Seu progresso: recorde, moedas, dragões desbloqueados e o dragão escolhido.",
+    "Estatísticas das suas partidas (partidas jogadas, distância, tempo, inimigos e obstáculos destruídos)."
+   ]
+  }
+ }
 ]

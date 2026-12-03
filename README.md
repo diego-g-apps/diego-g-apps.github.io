@@ -30,7 +30,8 @@ assets/img/favicon.svg      Icono de la pestaña del navegador
 _fuente/sitio.json          Nombre del desarrollador, correo, dirección de la web y fecha de actualización
 _fuente/apps.json           Datos de cada app en los 4 idiomas
 _fuente/textos.py           Todos los textos de la web en los 4 idiomas
-_fuente/build.py            Genera todas las páginas a partir de los archivos anteriores
+_fuente/build.py            Genera todas las páginas a partir de los archivos anteriores (solo lectura en este PC)
+_fuente/generar.py          Ejecuta build.py con las ampliaciones nuevas (usar este)
 ```
 
 Las carpetas que empiezan por `_` **no se publican** (GitHub Pages las ignora).
@@ -38,10 +39,11 @@ Las carpetas que empiezan por `_` **no se publican** (GitHub Pages las ignora).
 ## Regenerar las páginas
 
 ```
-python3 _fuente/build.py
+python3 _fuente/generar.py
 ```
 
-No necesita instalar nada. El script comprueba que cada app tenga sus textos en los 4 idiomas y su icono.
+`build.py` y `textos.py` están marcados como solo lectura en este PC: las novedades (permiso de vibración,
+texto de «Tus derechos» en apps sin anuncios) se añaden en `generar.py` sin tocarlos. No necesita instalar nada. El script comprueba que cada app tenga sus textos en los 4 idiomas y su icono.
 
 ## Añadir una app nueva
 
@@ -51,6 +53,7 @@ No necesita instalar nada. El script comprueba que cada app tenga sus textos en 
    - `"tipo": "admob"` si muestra anuncios de AdMob con el formulario de consentimiento de Google (UMP).
      Rellenar `anuncio` y `boton_privacidad`.
    - `"tipo": "sin_red"` si **no** tiene permiso de Internet ni SDK de terceros.
+     Si declara solo la vibración, añadir `"permisos": ["VIBRATE"]` (la política lo explica).
    - `"anuncios_g": true` si la app limita los anuncios a contenido para todos los públicos.
    - `"enlaces_externos": true` si la app abre enlaces a webs externas.
    - `"en_desarrollo": true` si aún no está publicada.
@@ -61,7 +64,7 @@ No necesita instalar nada. El script comprueba que cada app tenga sus textos en 
    - Si la app usa algo distinto (Firebase, compras, cuentas, ubicación…), hay que ampliar `build.py` y
      `textos.py` con una sección nueva. No reutilices un tipo que no describa la realidad.
 3. Poner el icono en `assets/img/<slug>.png` (128×128) y quitar `"icono": false`.
-4. Cambiar `fecha_iso` en `sitio.json`, ejecutar `python3 _fuente/build.py`, revisar y publicar.
+4. Cambiar `fecha_iso` en `sitio.json`, ejecutar `python3 _fuente/generar.py`, revisar y publicar.
 
 ## Cuándo actualizar una política
 
@@ -77,3 +80,8 @@ formulario **Seguridad de los datos** de esa app en Play Console.
 derrotas al pulsar «Reintentar»), contenido de anuncios G, copia de seguridad de Android activada y opción de
 conservar los datos al desinstalar. Al exportar su primer AAB, comprobar que los permisos del manifiesto coinciden
 con la tabla de la política (son los mismos del SDK de Google que en Crucigrama de Jergas).
+
+**Master of Zigzag:** la versión 2.0.0 (código 1000104) no tiene Internet, anuncios ni SDK de terceros. Solo declara
+el permiso `VIBRATE` (vibración al chocar o caer, desactivable en Opciones) y guarda en el teléfono ajustes, progreso
+y estadísticas (`user://saves`). Sin copia de seguridad de Android. Si una versión futura añade AdMob, cambiar su
+`"tipo"` a `"admob"` y revisar la política y el formulario de Seguridad de los datos antes de publicarla.
